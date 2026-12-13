@@ -1,0 +1,5 @@
+# Made by uv sync on your own computer
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.bak-*
