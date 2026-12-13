@@ -35,6 +35,7 @@ clustering, PCA, and an introduction to deep learning and NLP.
 
 | Section | Folder | What you build |
 |---|---|---|
+| Set up your computer | [`01B-set-up-your-computer`](01B-set-up-your-computer) | Notebook basics: code and Markdown cells, running cells, run order |
 | Python crash course | [`02-python-crash-course`](02-python-crash-course) | Types, strings, collections, loops, functions, dates and files |
 | NumPy | [`03-numpy`](03-numpy) | Arrays, indexing, maths, shapes and array creation |
 | pandas | [`04-pandas`](04-pandas) | Series, DataFrames, filtering, cleaning, groupby, merges, dates and stock data |
